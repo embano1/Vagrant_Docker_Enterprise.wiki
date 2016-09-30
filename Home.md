@@ -12,4 +12,4 @@ To add the registry node (Harbor) (under Admiral -> Templates -> Manage Registri
 
 For details see the user guides on VMware Harbor (https://github.com/vmware/harbor/blob/master/docs/user_guide.md) and VMware Admiral (https://github.com/vmware/admiral/wiki/User-guide)
 
-Thx @ryandotclair for the updates.
+Thx (@ryandotclair)[https://github.com/ryandotclair] for the updates.
